@@ -37,6 +37,8 @@ export const images = {
     "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1400&q=92",
   contact:
     "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&q=92",
+  cta:
+    "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?w=2400&q=92",
   project1:
     "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=92",
   project2:

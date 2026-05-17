@@ -7,6 +7,7 @@ type Props = {
   description?: string;
   align?: "left" | "center";
   size?: "default" | "large";
+  light?: boolean;
 };
 
 export function SectionHeader({
@@ -16,14 +17,16 @@ export function SectionHeader({
   description,
   align = "left",
   size = "default",
+  light = false,
 }: Props) {
   const alignClass = align === "center" ? "text-center mx-auto items-center" : "";
   const titleClass = size === "large" ? "heading-hero" : "heading-display";
+  const textClass = light ? "text-black-soft" : "text-aluminum-100";
 
   return (
     <AnimatedReveal className={`mb-20 flex max-w-4xl flex-col ${alignClass}`}>
       <p className="eyebrow mb-5">{eyebrow}</p>
-      <h2 className={`${titleClass} text-aluminum-100`}>
+      <h2 className={`${titleClass} ${textClass}`}>
         {title}{" "}
         <span className="metallic-text italic">{titleAccent}</span>
       </h2>

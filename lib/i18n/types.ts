@@ -67,7 +67,30 @@ export type Dictionary = {
     title: string;
     titleAccent: string;
     description: string;
-    items: readonly { title: string; category: string }[];
+    before: string;
+    after: string;
+    items: readonly {
+      title: string;
+      category: string;
+      before: string;
+      after: string;
+      location: string;
+      type: string;
+    }[];
+  };
+  why: {
+    eyebrow: string;
+    title: string;
+    titleAccent: string;
+    pillars: readonly { title: string; text: string }[];
+  };
+  cta: {
+    title: string;
+    titleAccent: string;
+    subtitle: string;
+    book: string;
+    whatsapp: string;
+    phone: string;
   };
   testimonials: {
     eyebrow: string;

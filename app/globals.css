@@ -461,3 +461,84 @@ body {
     transparent
   );
 }
+
+/* —— Brand collage dashboard —— */
+.dashboard-bg {
+  background:
+    radial-gradient(circle at 18% 8%, rgba(107, 127, 58, 0.22), transparent 26rem),
+    radial-gradient(circle at 82% 22%, rgba(168, 176, 188, 0.14), transparent 28rem),
+    radial-gradient(circle at 45% 90%, rgba(85, 107, 47, 0.14), transparent 30rem),
+    linear-gradient(180deg, #030303 0%, #080808 45%, #030303 100%);
+}
+
+.dashboard-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(circle at center, black 0%, transparent 78%);
+}
+
+.dashboard-panel {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.018) 42%, rgba(0, 0, 0, 0.48)),
+    rgba(7, 7, 7, 0.76);
+  box-shadow:
+    0 24px 80px rgba(0, 0, 0, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.075);
+  backdrop-filter: blur(32px) saturate(160%);
+  -webkit-backdrop-filter: blur(32px) saturate(160%);
+}
+
+.dashboard-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(120deg, rgba(255, 255, 255, 0.12), transparent 22%, transparent 70%, rgba(139, 154, 75, 0.1)),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='.045'/%3E%3C/svg%3E");
+  mix-blend-mode: screen;
+}
+
+.dashboard-kicker {
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--olive-500);
+}
+
+.dashboard-title {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: clamp(2rem, 4.8vw, 5rem);
+  font-weight: 300;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+}
+
+.logo-colossal {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: clamp(4.4rem, 16vw, 15rem);
+  font-weight: 300;
+  line-height: 0.78;
+  letter-spacing: -0.08em;
+}
+
+.thin-grid-line {
+  background: linear-gradient(90deg, transparent, rgba(168, 176, 188, 0.22), transparent);
+  height: 1px;
+}
+
+.device-frame {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background:
+    linear-gradient(135deg, rgba(248, 249, 251, 0.16), rgba(139, 149, 165, 0.03) 30%, rgba(0, 0, 0, 0.7)),
+    #050505;
+  box-shadow:
+    0 28px 80px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
